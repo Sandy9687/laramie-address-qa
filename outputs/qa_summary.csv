@@ -1,0 +1,8 @@
+issue,points,checked,share
+Duplicate address,2,45751.0,4.371489147778191e-05
+Number outside the ranges of nearby segments,930,41316.0,0.02250943944234679
+Odd/even on the wrong side of the street,3045,40386.0,0.07539741494577329
+Over 1 km from its street,324,44687.0,0.007250430774050619
+Street has no segment with an address range,104,,
+Street name not in centerlines,1064,45751.0,0.023256322266179973
+ZIP code differs from the street segment,1219,40386.0,0.030183727034120734

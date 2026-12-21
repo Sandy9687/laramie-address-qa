@@ -1,0 +1,9 @@
+geopandas>=1.0
+pyogrio
+pandas
+numpy
+shapely>=2.0
+requests
+folium
+matplotlib
+jupyter

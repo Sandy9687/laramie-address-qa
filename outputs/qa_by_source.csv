@@ -1,0 +1,8 @@
+issue,CITY,CNTY,TOWN,WAFB
+Duplicate address,0,2,0,0
+Number outside the ranges of nearby segments,595,313,21,1
+Odd/even on the wrong side of the street,1499,714,831,0
+Over 1 km from its street,0,290,0,34
+Street has no segment with an address range,0,104,0,0
+Street name not in centerlines,6,226,1,830
+ZIP code differs from the street segment,490,728,0,0
